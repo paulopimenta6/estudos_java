@@ -1,0 +1,41 @@
+# Saídas de compilação e empacotamento
+build/
+dist/
+target/
+out/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.zip
+
+# O NetBeans usa os demais arquivos de nbproject para compilar com Ant
+**/nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# Configurações locais de IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Arquivos locais e credenciais
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+.aws/
+.agents/
+.codex/
+*.log
+.DS_Store
+Thumbs.db
